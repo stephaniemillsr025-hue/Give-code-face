@@ -12,7 +12,9 @@ FDE Cohort H
 A Cinema Booking System 
 
 ## Link to Live App 
+https://cedi-cinema-tickets.lovable.app
 
 ## Table with inputs and outputs 
+
 
 ## Reflections 
