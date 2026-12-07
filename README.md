@@ -7,9 +7,9 @@ AI_USE.md = platform used + every prompt, in order
 screenshots = 2–3 images of your app
 
 ## About 
-Stephanie Baaba Mills - Robertson 
-FDE Cohort H 
-A Cinema Booking System 
+Stephanie Baaba Mills - Robertson.
+FDE Cohort H,
+A Cinema Booking System.
 
 ## Link to Live App 
 https://cedi-cinema-tickets.lovable.app
